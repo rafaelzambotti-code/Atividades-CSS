@@ -1,0 +1,156 @@
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+    font-family: Inter;
+}
+
+body {
+    background-color: #f3f4f6;
+    display: flex;
+    justify-content: center;
+    padding: 30px 15px;
+}
+
+.wrapper-site {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 1050px;
+    display: flex;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    padding: 20px;
+    gap: 20px;
+}
+
+.sidebar-magenta {
+    background-color: #b33982;
+    width: 25%;
+    color: #ffffff;
+    padding: 35px 20px;
+}
+
+.sidebar-magenta h2 {
+    font-size: 24px;
+    margin-bottom: 30px;
+}
+
+.sidebar-magenta ul {
+    list-style-type: disc;
+    padding-left: 20px;
+}
+
+.sidebar-magenta ul li {
+    font-size: 18px;
+    margin-bottom: 18px;
+}
+
+.painel-principal {
+    width: 75%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.linha-topo {
+    display: flex;
+    gap: 15px;
+    height: 130px;
+}
+
+.bloco-coral {
+    background-color: #e67e22;
+    color: #ffffff;
+    font-size: 34px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 2;
+}
+
+.imagem-pequena, .imagem-centro, .imagem-base {
+    background-color: #dddddd;
+    border: 2px dashed #aaaaaa;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    color: #666666;
+}
+
+.imagem-pequena {
+    flex: 1;
+}
+
+.sub-frase-linha, .titulo-meio-linha {
+    font-size: 16px;
+    color: #333333;
+    font-weight: 500;
+}
+
+.linha-centro {
+    display: flex;
+    gap: 15px;
+    height: 160px;
+}
+
+.bloco-azul-claro {
+    background-color: #a5c4d4;
+    flex: 1.5;
+    padding: 15px;
+}
+
+.bloco-azul-claro h3 {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.bloco-azul-claro p {
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.imagem-centro {
+    flex: 1;
+}
+
+.bloco-cinza-layout {
+    background-color: #dddddd;
+    border: 2px dashed #aaaaaa;
+    flex: 1;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-size: 14px;
+}
+
+.linha-base {
+    display: flex;
+    gap: 15px;
+    height: 140px;
+}
+
+.imagem-base {
+    width: 30%;
+}
+
+.bloco-verde-claro {
+    background-color: #a3c9a8;
+    width: 70%;
+    padding: 25px;
+}
+
+.bloco-verde-claro h3.vermelho-titulo {
+    color: #c0392b;
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.bloco-verde-claro p {
+    font-size: 15px;
+    color: #333333;
+}

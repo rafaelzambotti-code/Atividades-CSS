@@ -1,0 +1,38 @@
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+    font-family: Inter;
+}
+
+body {
+    background-color: #f5f5f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.moldura-branca {
+    background-color: #ffffff;
+    padding: 70px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    border-radius: 4px;
+}
+
+.circulo-imagem {
+    width: 280px;
+    height: 280px;
+    background-color: #cccccc;
+    border: 2px dashed #999999;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #666666;
+    font-weight: bold;
+    font-size: 22px;
+    letter-spacing: 2px;
+}

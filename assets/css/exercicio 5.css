@@ -1,0 +1,86 @@
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+    font-family: Inter;
+}
+
+body {
+    background-color: #e5e7eb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.layout-principal {
+    background-color: #ffffff;
+    width: 950px;
+    height: 650px;
+    display: flex;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+.barra-lateral-vermelha {
+    background-color: #f80000;
+    width: 30%;
+}
+
+.conteudo-principal {
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+}
+
+.topo-preto {
+    background-color: #111111;
+    height: 90px;
+}
+
+.area-textos {
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.txt-1 {
+    font-size: 22px;
+    font-weight: bold;
+    color: #000000;
+}
+
+.txt-2 {
+    font-size: 44px;
+    font-weight: bold;
+    color: #000000;
+}
+
+.txt-3 {
+    font-size: 55px;
+    font-weight: bold;
+    color: #f80000;
+    margin-left: 60px; 
+}
+
+.txt-4 {
+    font-size: 65px;
+    font-weight: bold;
+    color: #0033ff;
+}
+
+.botao-verde {
+    background-color: #66cc11;
+    border: 4px solid #000000;
+    border-radius: 50px;
+    width: 320px;
+    padding: 15px;
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+    color: #000000;
+    margin-top: 35px;
+    margin-left: 40px;
+}

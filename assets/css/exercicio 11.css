@@ -1,0 +1,121 @@
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+    font-family: Inter;
+}
+
+body {
+    background-color: #e5e7eb;
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+.grid-layout {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 1050px;
+    height: 680px;
+    display: flex;
+    padding: 15px;
+    gap: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.sidebar-roxa {
+    background-color: #d124db;
+    width: 25%;
+    color: #ffffff;
+    padding: 35px 20px;
+}
+
+.sidebar-roxa h2 {
+    text-align: center;
+    font-size: 26px;
+    margin-bottom: 45px;
+}
+
+.sidebar-roxa ul {
+    list-style-type: disc;
+    padding-left: 25px;
+}
+
+.sidebar-roxa ul li {
+    font-size: 20px;
+    margin-bottom: 25px;
+    font-weight: bold;
+}
+
+.painel-direito {
+    width: 75%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.bloco-topo-salmao {
+    background-color: #fb7171;
+    height: 33.33%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #ffffff;
+    font-size: 32px;
+    font-weight: bold;
+    letter-spacing: 6px;
+}
+
+.linha-meio, .linha-baixo {
+    height: 33.33%;
+    display: flex;
+    gap: 15px;
+}
+
+.bloco-azul-texto {
+    background-color: #93c5d7;
+    width: 65%;
+    padding: 20px;
+}
+
+.bloco-azul-texto h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.bloco-azul-texto p {
+    font-size: 16px;
+    line-height: 1.4;
+}
+
+.box-imagem-pq {
+    background-color: #cccccc;
+    border: 2px dashed #999999;
+    width: 35%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    color: #666666;
+}
+
+.bloco-verde-texto {
+    background-color: #98d7b3;
+    width: 65%;
+    padding: 20px;
+    text-align: center;
+}
+
+.bloco-verde-texto h3.titulo-vermelho {
+    color: #c81919;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.bloco-verde-texto p {
+    font-size: 16px;
+    line-height: 1.4;
+    color: #444444;
+}

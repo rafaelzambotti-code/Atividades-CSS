@@ -1,0 +1,97 @@
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+    font-family: Inter;
+}
+
+body {
+    background-color: #f5f5f5;
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+}
+
+.container-pagina {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 950px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.barra-navegacao {
+    background-color: #222222;
+    color: #ffffff;
+    padding: 15px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logotipo {
+    font-weight: bold;
+    font-size: 22px;
+}
+
+.links-menu span {
+    margin-left: 25px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.secao-banner {
+    background-color: #34495e;
+    height: 230px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #ffffff;
+}
+
+.secao-banner h1 {
+    font-size: 30px;
+}
+
+.grid-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card-individual {
+    background-color: #f9f9f9;
+    border: 1px solid #e0e0e0;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.placeholder-foto {
+    background-color: #dddddd;
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    color: #777777;
+}
+
+.card-individual h3 {
+    font-size: 18px;
+    color: #333333;
+}
+
+.minibox-desc {
+    background-color: #eeeeee;
+    padding: 10px;
+    font-size: 14px;
+    color: #666666;
+    border-radius: 4px;
+}
